@@ -1,34 +1,44 @@
-<h1 align="left">Hi, I'm Rico 👋</h1>
+# Rico Viviers
 
-<p>
-  I'm a developer focused on building reliable backend services and learning full-stack development.<br>
-  I enjoy working with modern technologies, solving real problems, and improving my skills every day.
-</p>
+**Junior Full-Stack Developer | TypeScript · React · Next.js · Node.js**
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+I build full-stack web applications, REST APIs, and developer tools. My focus is on writing maintainable code, designing practical solutions, and delivering reliable software from frontend to backend.
 
----
+I'm currently looking for opportunities to contribute to a development team, grow as an engineer, and work on real-world software.
 
-### 📊 GitHub Stats
+### Tech Stack
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=RicoLViviers&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=58A6FF" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicoLViviers&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF" height="150" alt="Top Languages" />
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
+### Featured Projects
 
-<p>
-  📍 South Africa &nbsp;·&nbsp;
-  📧 <a href="mailto:ricoleonardv@gmail.com">Contact me</a> &nbsp;·&nbsp;
-  <!--🌐 <a href="https://ricolviviers.github.io/portfolio/">Portfolio</a> -->
-</p>
+**[Mockdeck](https://github.com/RicoLViviers/mockdeck)**
+A lightweight Node.js CLI that generates REST API endpoints from JSON files, allowing developers to quickly create mock APIs for development and testing.
+
+**[OpenTK](https://github.com/opentk/opentk)**
+
+Open-source contributor with 7 merged upstream pull requests. Experience navigating an established codebase, addressing issues, and submitting changes through code review.
+
+### Technical Skills
+
+- **Languages:** TypeScript, JavaScript, C#, C++, Rust
+- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, REST APIs
+- **Databases:** PostgreSQL
+- **Tools:** Git, GitHub, Linux, npm
+
+### Contact
+
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ricoleonardv@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-RicoLViviers-181717?style=flat-square&logo=github)](https://github.com/RicoLViviers)
+
+South Africa (UTC+2)
+
+**Open to:** Junior Full-Stack Developer · Junior Software Developer · Remote Opportunities
