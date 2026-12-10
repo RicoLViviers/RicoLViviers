@@ -20,6 +20,7 @@ I'm currently looking for opportunities to contribute to a development team, gro
 ### Featured Projects
 
 **[Mockdeck](https://github.com/RicoLViviers/mockdeck)**
+
 A lightweight Node.js CLI that generates REST API endpoints from JSON files, allowing developers to quickly create mock APIs for development and testing.
 
 **[OpenTK](https://github.com/opentk/opentk)**
