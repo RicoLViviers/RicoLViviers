@@ -17,16 +17,6 @@ I'm currently looking for opportunities to contribute to a development team, gro
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### Featured Projects
-
-**[Mockdeck](https://github.com/RicoLViviers/mockdeck)**
-
-A lightweight Node.js CLI that generates REST API endpoints from JSON files, allowing developers to quickly create mock APIs for development and testing.
-
-**[OpenTK](https://github.com/opentk/opentk)**
-
-Open-source contributor with 7 merged upstream pull requests. Experience navigating an established codebase, addressing issues, and submitting changes through code review.
-
 ### Technical Skills
 
 - **Languages:** TypeScript, JavaScript, C#, C++, Rust
