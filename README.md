@@ -1,36 +1,43 @@
-<h1 align="left">Hi, I'm Rico 👋</h1>
+# Hi, I'm Rico Viviers
 
-<p>
-  I'm a developer focused on building reliable backend services and full-stack development.<br>
-  I enjoy working with modern technologies, solving real problems, and improving my skills every day.
-</p>
+**Full-Stack Web Developer** | Building reliable web apps, APIs, and developer tools with TypeScript, Next.js, Node.js, and PostgreSQL.
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=black" alt="Typescript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-ricolviviers.github.io-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://ricolviviers.github.io/portfolio/)
+[![Email](https://img.shields.io/badge/Email-ricoleonardv%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricoleonardv@gmail.com)
+[![Location](https://img.shields.io/badge/South%20Africa-Open%20to%20Remote-047857?style=for-the-badge)](#)
 
 ---
+
+### Tech Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+### Featured Projects
+
+- **[UptimeGrid](https://github.com/RicoLViviers/UptimeGrid)** — Full-stack API uptime, latency, and SSL certificate monitoring SaaS with public status pages and webhook alerts (`Next.js`, `TypeScript`, `PostgreSQL`)
+- **[PulseHook](https://github.com/RicoLViviers/PulseHook)** — Multi-tenant webhook delivery gateway with HMAC-SHA256 signing, exponential backoff retries, idempotency, and a dead-letter queue (`TypeScript`, `Node.js`, `PostgreSQL`, `Redis`)
+- **[SentinelQA](https://github.com/RicoLViviers/SentinelQA)** — End-to-end UI and API contract testing framework using the Page Object Model, Zod validation, and network fault injection in CI (`TypeScript`, `Playwright`, `Zod`, `GitHub Actions`)
+- **[Mockdeck](https://github.com/RicoLViviers/mockdeck)** — Zero-config npm CLI package that spins up local REST APIs with standard HTTP endpoints from JSON files (`Node.js`, `JavaScript`, `npm`)
+- **[OpenTK Contributions](https://github.com/opentk/opentk/pulls?q=is%3Apr+state%3Aclosed+involves%3ARicoLViviers)** — Merged upstream pull requests implementing vector array overloads and infinite perspective projection matrices (`C#`)
+
+---
+
 
 ### 📊 GitHub Stats
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=RicoLViviers&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=58A6FF" height="150" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicoLViviers&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF" height="150" alt="Top Languages" />
-</p>
-
----
-
-<p>
-  📍 South Africa &nbsp;·&nbsp;
-  📧 <a href="mailto:ricoleonardv@gmail.com">Contact me</a> &nbsp;
-  <!--🌐 <a href="https://ricolviviers.github.io/portfolio/">Portfolio</a> -->
 </p>
