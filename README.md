@@ -1,10 +1,10 @@
 # Hi, I'm Rico Viviers
 
-**Full-Stack Web Developer** | Building reliable web apps, APIs, and developer tools with TypeScript, Next.js, Node.js, and PostgreSQL.
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-ricolviviers.github.io-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://ricolviviers.github.io/portfolio/)
 [![Email](https://img.shields.io/badge/Email-ricoleonardv%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricoleonardv@gmail.com)
 [![Location](https://img.shields.io/badge/South%20Africa-Open%20to%20Remote-047857?style=for-the-badge)](#)
+
+**Full-Stack Web Developer** | Building reliable web apps, APIs, and developer tools with TypeScript, Next.js, Node.js, and PostgreSQL.
 
 ---
 
@@ -34,10 +34,9 @@
 
 ---
 
-
-### 📊 GitHub Stats
+### GitHub Activity
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=RicoLViviers&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=58A6FF" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicoLViviers&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF" height="150" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/RicoLViviers/RicoLViviers/output/github-stats.svg" height="150" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/RicoLViviers/RicoLViviers/output/top-langs.svg" height="150" alt="Top Languages" />
 </p>
