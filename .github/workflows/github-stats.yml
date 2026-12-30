@@ -1,0 +1,32 @@
+name: Generate GitHub Stats SVGs
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate GitHub Stats Card
+        uses: jstrieb/github-stats@v1
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EXCLUDED: ""
+          EXCLUDED_LANGS: ""
+          COUNT_STATS_FROM_FORKS: "false"
+
+      - name: Push SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: generated
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
