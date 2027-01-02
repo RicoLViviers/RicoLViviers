@@ -26,9 +26,6 @@
 
 ### Featured Projects
 
-- **[UptimeGrid](https://github.com/RicoLViviers/UptimeGrid)** — Full-stack API uptime, latency, and SSL certificate monitoring SaaS with public status pages and webhook alerts (`Next.js`, `TypeScript`, `PostgreSQL`)
-- **[PulseHook](https://github.com/RicoLViviers/PulseHook)** — Multi-tenant webhook delivery gateway with HMAC-SHA256 signing, exponential backoff retries, idempotency, and a dead-letter queue (`TypeScript`, `Node.js`, `PostgreSQL`, `Redis`)
-- **[SentinelQA](https://github.com/RicoLViviers/SentinelQA)** — End-to-end UI and API contract testing framework using the Page Object Model, Zod validation, and network fault injection in CI (`TypeScript`, `Playwright`, `Zod`, `GitHub Actions`)
 - **[Mockdeck](https://github.com/RicoLViviers/mockdeck)** — Zero-config npm CLI package that spins up local REST APIs with standard HTTP endpoints from JSON files (`Node.js`, `JavaScript`, `npm`)
 - **[OpenTK Contributions](https://github.com/opentk/opentk/pulls?q=is%3Apr+state%3Aclosed+involves%3ARicoLViviers)** — Merged upstream pull requests implementing vector array overloads and infinite perspective projection matrices (`C#`)
 
